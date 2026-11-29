@@ -39,6 +39,10 @@ It reacts to **MIDI input** or **MIDI files**, allowing you to *see* harmony and
 
 This repository contains the complete visualizer and ASTRAL TRIAL game, but intentionally excludes the author's recorded movable-do voice samples. The public build uses the WebAudio synthesizer for note playback. No voice PCM, voice manifest, or generated voice bank is included.
 
+### Circle-of-fifths chord notation
+
+This notation starts from the lowest sounding note and shows which notes are required and which can be added. See the reading guide and examples in the [circle-of-fifths notation specification](./docs/fifths-chord-notation.md) (Japanese).
+
 ---
 
 ### 📜 License
@@ -101,6 +105,10 @@ This repository contains the complete visualizer and ASTRAL TRIAL game, but inte
 ### 公開ソース版について
 
 このリポジトリには、ビジュアライザーとASTRAL TRIALの全機能を収録しています。ただし、作者本人が録音した移動ド音声サンプルは含みません。公開版の発音にはWebAudioシンセを使用し、音声PCM、音声マニフェスト、生成済み音声バンクはいずれも収録していません。
+
+### 五度圏法によるコード表記
+
+実際の最低音を起点に、必ず弾く音と、選んで加えられる音の範囲を示します。読み方と用例は [五度圏法の仕様](./docs/fifths-chord-notation.md) を参照してください。
 
 ---
 
